@@ -1,0 +1,21 @@
+station_id,station_name,city,region,latitude,longitude,elevation_m,climate_zone,installation_year,sensor_type
+2824,Phoenix Weather Hub,Phoenix,Northwest,35.781,-108.9777,31,Dry,2017,Hybrid
+1409,Seattle Weather Hub,Seattle,Southeast,31.6689,-112.3731,1383,Humid,1997,Hybrid
+5506,Miami Weather Hub,Miami,West,33.6155,-105.4264,1088,Humid,2018,Hybrid
+5012,Denver Weather Hub,Denver,Northeast,27.9958,-74.196,327,Tropical,2004,Manual
+4657,Boston Weather Hub,Boston,Northeast,46.2508,-104.4717,792,Alpine,1997,Automated
+3286,Dallas Weather Hub,Dallas,South,30.4696,-108.373,331,Dry,2022,Automated
+2679,Chicago Weather Hub,Chicago,Mountain,31.6714,-89.673,1499,Dry,2006,Hybrid
+9935,Atlanta Weather Hub,Atlanta,Northwest,41.0842,-86.1017,297,Tropical,2015,Automated
+2424,Portland Weather Hub,Portland,Northeast,42.499,-115.1763,1559,Coastal,2015,Manual
+7912,Las Vegas Weather Hub,Las Vegas,Northeast,30.2708,-106.4887,234,Dry,2021,Automated
+1520,Houston Weather Hub,Houston,Midwest,32.5709,-109.542,869,Tropical,2017,Hybrid
+1488,Detroit Weather Hub,Detroit,Northwest,40.7305,-102.6359,1884,Dry,2003,Automated
+2535,San Diego Weather Hub,San Diego,Northwest,42.8797,-94.8952,1759,Tropical,2007,Hybrid
+4582,Nashville Weather Hub,Nashville,Northwest,48.9358,-116.5301,2026,Humid,2019,Automated
+4811,Charlotte Weather Hub,Charlotte,Midwest,27.6316,-90.1179,1734,Tropical,1997,Hybrid
+9279,Orlando Weather Hub,Orlando,Mountain,39.3013,-98.7253,1034,Tropical,2022,Automated
+1434,Salt Lake City Weather Hub,Salt Lake City,South,42.2973,-87.1876,1097,Alpine,2005,Automated
+4257,Minneapolis Weather Hub,Minneapolis,Southeast,35.4344,-99.4989,1083,Tropical,2019,Automated
+9928,Austin Weather Hub,Austin,Northeast,46.9031,-76.992,1227,Alpine,2011,Manual
+7873,Tampa Weather Hub,Tampa,Northwest,28.6681,-82.8244,2177,Humid,2014,Hybrid
